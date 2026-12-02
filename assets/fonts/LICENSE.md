@@ -3,6 +3,9 @@
 These font files are redistributed under the SIL Open Font License 1.1.
 
 - **Fira Code**, Copyright The Fira Code Project Authors
+- **IM Fell English SC**, Copyright Igino Marini (field atlas edition)
+- **EB Garamond**, Copyright The EB Garamond Project Authors (field atlas edition)
+- **IBM Plex Mono** and **IBM Plex Sans Condensed**, Copyright IBM Corp. (field atlas edition)
 
 The files come from the `@fontsource` npm packages. Full licence text follows.
 

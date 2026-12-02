@@ -1,0 +1,358 @@
+{
+ "surveyed": "2026-12-02",
+ "source": "GitHub REST search API, public repositories of arman080325 (forks excluded)",
+ "repositories": [
+  {
+   "name": "demo-file",
+   "created": "2025-02-02",
+   "pushed": "2025-02-02",
+   "language": null,
+   "homepage": null,
+   "description": null
+  },
+  {
+   "name": "Student-Management-System",
+   "created": "2025-05-08",
+   "pushed": "2025-05-08",
+   "language": "Java",
+   "homepage": null,
+   "description": "A Java Swing-based Student Management System using Oracle DB for storing student details. Features include adding, updating, deleting, and searching records with a user-friendly interface, table display, and JDBC connectivity. It ensures efficient, secure, and organized student data management."
+  },
+  {
+   "name": "Codepipeline-demo-main",
+   "created": "2025-06-24",
+   "pushed": "2025-06-24",
+   "language": "JavaScript",
+   "homepage": null,
+   "description": null
+  },
+  {
+   "name": "devops-demo",
+   "created": "2025-07-01",
+   "pushed": "2025-07-01",
+   "language": "JavaScript",
+   "homepage": null,
+   "description": null
+  },
+  {
+   "name": "code-pipeline-project",
+   "created": "2025-07-27",
+   "pushed": "2025-07-28",
+   "language": "HCL",
+   "homepage": null,
+   "description": null
+  },
+  {
+   "name": "code-pipeline-project2",
+   "created": "2025-07-28",
+   "pushed": "2025-07-28",
+   "language": null,
+   "homepage": null,
+   "description": null
+  },
+  {
+   "name": "CICD_DevSecOpsTask2",
+   "created": "2025-07-28",
+   "pushed": "2025-07-28",
+   "language": "JavaScript",
+   "homepage": null,
+   "description": null
+  },
+  {
+   "name": "IWT-TRAVEL-WEBSITE-PROJECT",
+   "created": "2025-09-12",
+   "pushed": "2025-09-23",
+   "language": "HTML",
+   "homepage": null,
+   "description": null
+  },
+  {
+   "name": "SKILL-LAB-PROJECT",
+   "created": "2025-09-12",
+   "pushed": "2025-09-16",
+   "language": null,
+   "homepage": null,
+   "description": null
+  },
+  {
+   "name": "armeen-website",
+   "created": "2025-10-30",
+   "pushed": "2026-10-25",
+   "language": "JavaScript",
+   "homepage": "https://armeen.space",
+   "description": null
+  },
+  {
+   "name": "FINAL-IWT-PROJECT",
+   "created": "2025-11-03",
+   "pushed": "2026-07-06",
+   "language": "HTML",
+   "homepage": null,
+   "description": null
+  },
+  {
+   "name": "Disease_Prediction_Project",
+   "created": "2025-11-11",
+   "pushed": "2025-12-04",
+   "language": "Python",
+   "homepage": null,
+   "description": null
+  },
+  {
+   "name": "armeen-water-reminder",
+   "created": "2025-11-11",
+   "pushed": "2025-11-11",
+   "language": "JavaScript",
+   "homepage": null,
+   "description": null
+  },
+  {
+   "name": "ML-OPEN-BOOK-EXAM",
+   "created": "2025-11-28",
+   "pushed": "2025-11-28",
+   "language": "Jupyter Notebook",
+   "homepage": null,
+   "description": null
+  },
+  {
+   "name": "Event-Management-Project",
+   "created": "2026-01-12",
+   "pushed": "2026-01-15",
+   "language": "CSS",
+   "homepage": null,
+   "description": null
+  },
+  {
+   "name": "DevTrackr-Learning-Progress",
+   "created": "2026-04-15",
+   "pushed": "2026-04-24",
+   "language": "JavaScript",
+   "homepage": null,
+   "description": "Learning Progress Tracker Web App where users can:  Track daily learning (what they studied) See progress visually (progress bars / stats) Set goals + deadlines Stay consistent across domains like: Web Development Java DSA Java Full Stack Cybersecurity"
+  },
+  {
+   "name": "The-Apna-College-Journey",
+   "created": "2026-04-23",
+   "pushed": "2026-04-24",
+   "language": null,
+   "homepage": null,
+   "description": null
+  },
+  {
+   "name": "GrabMedia-Project",
+   "created": "2026-04-30",
+   "pushed": "2026-11-15",
+   "language": "JavaScript",
+   "homepage": "https://arman080325.github.io/GrabMedia-Project/",
+   "description": null
+  },
+  {
+   "name": "Arman-Portfolio",
+   "created": "2026-05-03",
+   "pushed": "2026-12-01",
+   "language": "TypeScript",
+   "homepage": "https://arman-portfolio.online",
+   "description": null
+  },
+  {
+   "name": "Arman-portfolio-api",
+   "created": "2026-05-05",
+   "pushed": "2026-05-05",
+   "language": "JavaScript",
+   "homepage": "https://arman-portfolio-api.vercel.app",
+   "description": null
+  },
+  {
+   "name": "Network-packet-analyzer",
+   "created": "2026-05-12",
+   "pushed": "2026-11-25",
+   "language": "JavaScript",
+   "homepage": "https://network-packet-analyzer-tan.vercel.app",
+   "description": null
+  },
+  {
+   "name": "Aleeza-Birthday",
+   "created": "2026-05-16",
+   "pushed": "2026-05-16",
+   "language": "HTML",
+   "homepage": "https://aleeza-birthday-chi.vercel.app",
+   "description": null
+  },
+  {
+   "name": "Ethical-Hacking-Notes",
+   "created": "2026-06-02",
+   "pushed": "2026-06-03",
+   "language": "C",
+   "homepage": null,
+   "description": null
+  },
+  {
+   "name": "fsociety-web",
+   "created": "2026-06-07",
+   "pushed": "2026-11-16",
+   "language": "JavaScript",
+   "homepage": "https://fsociety-web.vercel.app",
+   "description": null
+  },
+  {
+   "name": "arman080325",
+   "created": "2026-06-07",
+   "pushed": "2026-12-02",
+   "language": "Python",
+   "homepage": null,
+   "description": null
+  },
+  {
+   "name": "arman-learning-streak",
+   "created": "2026-06-12",
+   "pushed": "2026-12-02",
+   "language": "Java",
+   "homepage": null,
+   "description": "My own learning streak and monitoring to build a daily productive habit and be an useful asset for the future. Consistency is the key , and this repo will track that."
+  },
+  {
+   "name": "the-khans",
+   "created": "2026-06-12",
+   "pushed": "2026-06-12",
+   "language": "CSS",
+   "homepage": null,
+   "description": "A private, invite-only family website for The Khans — photo gallery, interactive family tree, and shared memories. Built with vanilla HTML, CSS & JavaScript."
+  },
+  {
+   "name": "SiteShield-Web",
+   "created": "2026-06-19",
+   "pushed": "2026-11-20",
+   "language": "Python",
+   "homepage": null,
+   "description": null
+  },
+  {
+   "name": "premium-site",
+   "created": "2026-06-24",
+   "pushed": "2026-06-24",
+   "language": "CSS",
+   "homepage": null,
+   "description": null
+  },
+  {
+   "name": "Student-Management-System-Java-Springboot",
+   "created": "2026-07-04",
+   "pushed": "2026-07-04",
+   "language": "Java",
+   "homepage": "https://student-management-system-java-springboot.onrender.com",
+   "description": "Student-Management-System-Java-Springboot"
+  },
+  {
+   "name": "Banking-Management-System-Java",
+   "created": "2026-07-05",
+   "pushed": "2026-07-10",
+   "language": "Java",
+   "homepage": "https://banking-management-system-java.onrender.com",
+   "description": "Banking-Management-System-Java"
+  },
+  {
+   "name": "Full-Stack-Travel-Platform",
+   "created": "2026-07-06",
+   "pushed": "2026-07-29",
+   "language": "HTML",
+   "homepage": null,
+   "description": null
+  },
+  {
+   "name": "Disease-Prediction-Updated",
+   "created": "2026-07-06",
+   "pushed": "2026-07-06",
+   "language": "Python",
+   "homepage": "https://disease-prediction-updated.vercel.app",
+   "description": null
+  },
+  {
+   "name": "cineroulette",
+   "created": "2026-07-11",
+   "pushed": "2026-08-18",
+   "language": "TypeScript",
+   "homepage": "https://cineroulette-web-nu.vercel.app",
+   "description": null
+  },
+  {
+   "name": "insta-reels-downloader",
+   "created": "2026-07-27",
+   "pushed": "2026-07-27",
+   "language": "Python",
+   "homepage": null,
+   "description": null
+  },
+  {
+   "name": "NH44-project",
+   "created": "2026-08-10",
+   "pushed": "2026-08-10",
+   "language": "TypeScript",
+   "homepage": null,
+   "description": null
+  },
+  {
+   "name": "GitAtlas-Project",
+   "created": "2026-08-16",
+   "pushed": "2026-11-03",
+   "language": "JavaScript",
+   "homepage": "https://git-atlas-project.vercel.app",
+   "description": null
+  },
+  {
+   "name": "SnapURL-Project",
+   "created": "2026-08-18",
+   "pushed": "2026-08-18",
+   "language": "TypeScript",
+   "homepage": "https://snapurl-project.vercel.app",
+   "description": null
+  },
+  {
+   "name": "ai-face-recognition",
+   "created": "2026-09-21",
+   "pushed": "2026-09-22",
+   "language": "Python",
+   "homepage": null,
+   "description": null
+  },
+  {
+   "name": "sanjana-portfolio",
+   "created": "2026-10-21",
+   "pushed": "2026-11-09",
+   "language": "TypeScript",
+   "homepage": "https://sanjana-portfolio-silk.vercel.app",
+   "description": "Official portfolio website of Sanjana Mohanta (Niu) — Secure Web Developer & AppSec Specialist"
+  },
+  {
+   "name": "arman-devspace",
+   "created": "2026-11-11",
+   "pushed": "2026-12-01",
+   "language": "TypeScript",
+   "homepage": "https://arman-devspace.vercel.app",
+   "description": "A personal software engineering workspace to explore, modernize, build, and manage 100+ open-source projects using modern frameworks."
+  },
+  {
+   "name": "Stock-Trading-Platform",
+   "created": "2026-11-16",
+   "pushed": "2026-11-16",
+   "language": "JavaScript",
+   "homepage": null,
+   "description": null
+  },
+  {
+   "name": "DevVault",
+   "created": "2026-11-16",
+   "pushed": "2026-12-01",
+   "language": "TypeScript",
+   "homepage": "https://devvault-nine.vercel.app",
+   "description": null
+  },
+  {
+   "name": "Mental-Health-Score",
+   "created": "2026-11-27",
+   "pushed": "2026-11-27",
+   "language": "Jupyter Notebook",
+   "homepage": null,
+   "description": "🌿 AI-powered student wellness analytics platform — behavioral scoring, 4-pillar diagnostics, habit optimizer & PDF reports. Built with FastAPI + scikit-learn."
+  }
+ ]
+}
