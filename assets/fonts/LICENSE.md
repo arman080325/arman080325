@@ -2,12 +2,16 @@
 
 These font files are redistributed under the SIL Open Font License 1.1.
 
-- **Fira Code**, Copyright The Fira Code Project Authors
+- **Fira Code**, Copyright The Fira Code Project Authors (terminal edition)
+- **UnifrakturMaguntia**, Copyright j. 'mach' wust and Peter Wiegel (newspaper edition)
+- **Playfair Display**, Copyright The Playfair Project Authors (newspaper edition)
+- **Source Serif 4**, Copyright Adobe (newspaper edition)
+- **Courier Prime**, Copyright The Courier Prime Project Authors (newspaper edition)
 
 The files come from the `@fontsource` npm packages. Full licence text follows.
 
 ```
-Copyright 2014-2020 The Fira Code Project Authors (https://github.com/tonsky/FiraCode)
+Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name "Playfair Display". PlayfairDisplay-Italic[wght].ttf: Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name "Playfair Display".
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
